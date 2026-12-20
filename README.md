@@ -10,7 +10,7 @@
 <h1 align="center">Ilias Lyamoudi</h1>
 
 <p align="center">
-<strong>AI Product Engineer &amp; AI Systems Builder · Founder of Dywan Dev</strong>
+<strong>AI Product Engineer &amp; Systems Builder · Founder of Dywan Dev</strong>
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@ I design and ship production-grade digital products, from client platforms to Dy
 
 ## 🛠️ About
 
-I am a **AI Product Engineer, AI Systems Builder & the founder of Dywan Dev**. I design and ship complete digital systems: public product surfaces, admin platforms, content flows, and the integrations that make them production-ready.
+I am a **AI Product Engineer, Systems Builder & the founder of Dywan Dev**. I design and ship complete digital systems: public product surfaces, admin platforms, content flows, and the integrations that make them production-ready.
 
 After years of focused full-stack engineering, I built Dywan Dev as the studio brand for my professional work: premade systems, client delivery, custom product platforms and technical blogging. In parallel, I run private local AI systems R&D to support reliable product generation inside the studio. The tooling stays proprietary; the proof is what ships.
 
